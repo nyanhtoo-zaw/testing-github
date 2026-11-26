@@ -1,5 +1,5 @@
 _Hello_
-
+dgdvisuyuierhuw4ury8934u90uf0w9eiu90rwiu r90ui-0qw]ir9-r3
 ## Introduction
 Hi, this is Jiwon, Nasser, Sayed, and Nyan. In 2026, software ethics are no longer just ideas. They are professional survival. These three pillars define how we survive and succeed as professionals.
 
